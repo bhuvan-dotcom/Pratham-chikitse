@@ -1,0 +1,2 @@
+-keep class com.prathamchikitse.model.** { *; }
+-keep class android.speech.tts.** { *; }
